@@ -1,0 +1,121 @@
+2026-05-15 11:49:50,417  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 11:49:50,417  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 11:49:50,708  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 11:49:50,708  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 11:49:50,708  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 11:50:00,990  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [11:50:00] WARNING | Continuous stress/distress for 8s | emotion=stressed gesture=NONE
+2026-05-15 11:50:00,991  WARNING   PatientMonitor: [11:50:00] WARNING | Continuous stress/distress for 8s | emotion=stressed gesture=NONE
+2026-05-15 11:50:05,856  INFO      PatientMonitor.AlertSystem: Patient signalled OK (thumbs-up). Alert cleared.
+2026-05-15 11:50:06,585  INFO      PatientMonitor.AlertSystem: Voice alert repeated for active CRITICAL.
+2026-05-15 11:50:10,257  INFO      PatientMonitor.AlertSystem: Patient signalled OK (thumbs-up). Alert cleared.
+2026-05-15 11:50:31,038  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [11:50:31] WARNING | Continuous stress/distress for 21s | emotion=stressed gesture=STOP
+2026-05-15 11:50:31,038  WARNING   PatientMonitor: [11:50:31] WARNING | Continuous stress/distress for 21s | emotion=stressed gesture=STOP
+2026-05-15 11:50:31,399  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:00:34,730  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:00:34,734  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:00:34,955  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:00:34,955  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:00:34,955  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:00:53,865  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:00:53] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:00:53,865  WARNING   PatientMonitor: [12:00:53] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:00:56,319  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:06:14,167  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:06:14,167  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:06:14,252  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:06:14,252  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:06:14,252  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:07:15,912  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:14:18,712  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:14:18,713  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:14:18,794  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:14:18,794  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:14:18,794  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:14:37,636  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:14:37] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:14:37,636  WARNING   PatientMonitor: [12:14:37] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:15:08,979  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:19:07,496  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:19:07,496  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:19:07,586  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:19:07,587  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:19:07,587  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:19:42,218  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:20:23,067  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:20:23,071  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:20:23,164  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:20:23,164  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:20:23,164  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:20:28,191  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:20:28] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:20:28,191  WARNING   PatientMonitor: [12:20:28] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:20:49,774  INFO      PatientMonitor.AlertSystem: Voice alert repeated for active CRITICAL.
+2026-05-15 12:20:51,722  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:24:10,700  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:24:10,700  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:24:10,789  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:24:10,789  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:24:10,790  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:24:30,353  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:24:30] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:24:30,353  WARNING   PatientMonitor: [12:24:30] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:25:00,092  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:30:52,648  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:30:52,648  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:30:52,736  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:30:52,737  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:30:52,737  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:31:32,562  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:37:40,911  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:37:40,918  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:37:41,002  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:37:41,002  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:37:41,003  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:38:02,443  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:38:02] CRITICAL | Emergency gesture detected: EMERGENCY | emotion=neutral gesture=EMERGENCY
+2026-05-15 12:38:02,443  WARNING   PatientMonitor: [12:38:02] CRITICAL | Emergency gesture detected: EMERGENCY | emotion=neutral gesture=EMERGENCY
+2026-05-15 12:38:20,681  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:44:07,466  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:44:07,466  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:44:07,552  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:44:07,552  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:44:07,552  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 12:45:19,475  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:45:19] CRITICAL | Emergency gesture detected: EMERGENCY | emotion=surprised gesture=EMERGENCY
+2026-05-15 12:45:19,475  WARNING   PatientMonitor: [12:45:19] CRITICAL | Emergency gesture detected: EMERGENCY | emotion=surprised gesture=EMERGENCY
+2026-05-15 12:46:02,831  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [12:46:02] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:46:02,831  WARNING   PatientMonitor: [12:46:02] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 12:46:17,849  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 12:59:38,176  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 12:59:38,176  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 12:59:38,266  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 12:59:38,266  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 12:59:38,266  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 13:00:21,535  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 13:00:53,538  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 13:00:53,538  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 13:00:53,625  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 13:00:53,625  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 13:00:53,625  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 13:00:58,316  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [13:00:58] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 13:00:58,316  WARNING   PatientMonitor: [13:00:58] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 13:01:15,904  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 13:01:36,537  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 13:01:36,537  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 13:01:36,627  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 13:01:36,628  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 13:01:36,628  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 13:01:55,665  INFO      PatientMonitor: Patient Monitor stopped.
+2026-05-15 13:03:31,791  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-05-15 13:03:31,797  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-05-15 13:03:31,883  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-05-15 13:03:31,883  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-05-15 13:03:31,883  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-05-15 13:03:38,221  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [13:03:38] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 13:03:38,221  WARNING   PatientMonitor: [13:03:38] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-05-15 13:03:51,128  INFO      PatientMonitor: Patient Monitor stopped.
+2026-06-21 13:52:41,517  INFO      comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\realv\\.virtualenvs\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-06-21 13:52:41,517  INFO      comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\realv\.virtualenvs\.venv\Lib\site-packages\comtypes\gen'
+2026-06-21 13:52:41,565  INFO      comtypes.client._generate: Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: Typelib different than module
+2026-06-21 13:52:41,571  INFO      comtypes.client._generate: # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-06-21 13:52:41,613  INFO      comtypes.client._generate: # Generating comtypes.gen.SpeechLib
+2026-06-21 13:52:42,190  INFO      PatientMonitor.AlertSystem: pyttsx3 voice engine initialised.
+2026-06-21 13:52:42,190  INFO      PatientMonitor.AlertSystem: Voice alert system started.
+2026-06-21 13:52:42,196  INFO      PatientMonitor: Patient Monitor started.  Source: 0
+2026-06-21 13:52:59,299  WARNING   PatientMonitor.AlertSystem: ALERT FIRED: [13:52:59] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-06-21 13:52:59,299  WARNING   PatientMonitor: [13:52:59] CRITICAL | Emergency gesture detected: HELP | emotion=neutral gesture=HELP
+2026-06-21 13:53:09,663  INFO      PatientMonitor: Patient Monitor stopped.
